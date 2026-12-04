@@ -1,0 +1,12 @@
+algo: M2Distill
+# Keep ER's historical replay storage (len(dataset)//5 sequence windows per task).
+n_memories: 1000
+# Smaller replay minibatch than current batch=32 prevents concatenated batch OOM.
+replay_batch_size: 8
+# Number of Monte Carlo actions for forward KL(student || teacher).
+kl_samples: 4
+# M2Distill paper: LIBERO-OBJECT and LIBERO-SPATIAL
+lambda_image: 0.05
+lambda_text: 0.05
+lambda_extra: 0.05
+lambda_policy: 0.05

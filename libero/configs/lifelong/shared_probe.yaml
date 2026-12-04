@@ -1,0 +1,6 @@
+algo: SharedProbe
+max_tasks: 3
+methods: [subspace]
+shared_rank: 4
+min_ratio: 0.5
+rollout_modes: [base, original, shared, private, exact, compressed, cross]

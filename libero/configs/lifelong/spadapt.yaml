@@ -1,0 +1,7 @@
+algo: SPAdapt
+#B 为共享＋当前专属，C 为共享＋已学专属加权
+branch: C
+max_tasks: -1
+start_task: 0
+#	分叉时加载的 checkpoint；从 task0 开始时留空
+fork_checkpoint: ""
